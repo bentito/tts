@@ -55,7 +55,7 @@ def generate_audio_for_voice(voice_name, script_data):
             # actually gpt-4o-audio-preview supports 'voice' param in 'audio' dict.
             
             completion = client.chat.completions.create(
-                model="gpt-4o-audio-preview",
+                model="gpt-audio",
                 modalities=["text", "audio"],
                 audio={"voice": voice_name, "format": "mp3"},
                 messages=[

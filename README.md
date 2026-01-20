@@ -5,7 +5,7 @@ This Python application generates emotional, "actor-like" voiceovers from a scri
 ## Features
 
 ### OpenAI Implementation (`main.py`)
-- **Model**: `gpt-4o-audio-preview`.
+- **Model**: `gpt-audio` (latest generation).
 - **Voices**: `alloy`, `echo`, `shimmer`.
 - **Key Features**: Highly emotive voices, strict script adherence checks, automatic duration validation.
 - **Fallback**: Automatically falls back to standard `tts-1` if issues are detected.
